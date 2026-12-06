@@ -1,0 +1,9 @@
+common:
+  tags:
+    - drivers
+    - misc
+    - gzip
+  platform_allow:
+    - canmv_k230_01studio/k230/c908
+tests:
+  drivers.misc.k230_gzip: {}
